@@ -7,6 +7,6 @@
     "binding": "ASSETS"
   },
   "vars": {
-    "GATEWAY_ORIGIN": "https://aes-gateway.pages.dev/"
+    "GATEWAY_ORIGIN": ""
   }
 }
