@@ -1,0 +1,12 @@
+{
+  "name": "tfms-sports-tv",
+  "main": "./worker.mjs",
+  "compatibility_date": "2026-12-09",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  "vars": {
+    "GATEWAY_ORIGIN": "https://aes-gateway.pages.dev/"
+  }
+}
